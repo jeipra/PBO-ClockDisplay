@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=ClockDisplay
+comment1.params=
+comment1.target=ClockDisplay()
+comment2.params=
+comment2.target=void\ setToCurrentTime()
+comment2.text=\r\n\ Update\ jam\ ke\ waktu\ komputer\ sekarang\r\n
+comment3.params=
+comment3.target=java.lang.String\ getTime()
+comment3.text=\r\n\ Return\ the\ current\ time\ of\ this\ display\ in\ the\ format\ HH\:MM\:SS\r\n
+comment4.params=
+comment4.target=void\ updateDisplay()
+comment4.text=\r\n\ Update\ the\ internal\ string\ that\ represents\ the\ display.\r\n
+numComments=5
